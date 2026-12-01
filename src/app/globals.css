@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* prototype tokens (STAGE hi-fi) */
+:root { --bg:#f4f4ed; --bg2:#eceee3; --paper:#ffffff; --sand:#dde1d2; --ink:#111112; --ink2:#282c20; --muted:#535450; --line:#d9dccd; --lime:#d2ff00; }
+body { background: var(--bg); color: var(--ink); }
